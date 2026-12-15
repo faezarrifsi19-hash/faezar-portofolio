@@ -1,66 +1,66 @@
 const projects = [
   {
-    number:"PROJECT 01", title:"BOWAR", subtitle:"Website Pemesanan Komputer Warnet",
+    number:"PROJECT 01", title:"BOWAR", subtitle:"Internet Cafe PC Booking Website",
     image:"assets/Bowar.png",
-    description:"Proyek website pemesanan komputer untuk kebutuhan operasional warnet. Proyek ini berfokus pada pemahaman kebutuhan sistem dan penyusunan dokumentasi.",
-    goal:"Menyusun gambaran sistem pemesanan komputer warnet agar kebutuhan dan proses pengguna dapat dipahami dengan lebih terstruktur.",
-    role:"Berkontribusi pada analisis kebutuhan sistem, dokumentasi proyek, penyusunan laporan, dan persiapan presentasi.",
-    learning:"Memahami pentingnya menggali kebutuhan pengguna, mendokumentasikan proses, dan menyampaikan rancangan sistem.",
-    tools:"Analisis kebutuhan sistem, dokumentasi proyek, laporan, dan presentasi."
+    description:"A computer booking website project designed for internet cafe operational needs. This project focused on understanding system requirements and preparing structured documentation.",
+    goal:"To map out an internet cafe PC booking system so user requirements and workflows can be understood in a structured manner.",
+    role:"Contributed to system requirements analysis, project documentation, report writing, and presentation preparation.",
+    learning:"Learned the importance of eliciting user requirements, documenting workflows, and presenting system designs clearly.",
+    tools:"System Requirements Analysis, Project Documentation, Reporting, and Presentation."
   },
   {
-    number:"PROJECT 02", title:"Smart Waste Management", subtitle:"Sistem Pemantauan Tempat Sampah Berbasis IoT",
+    number:"PROJECT 02", title:"Smart Waste Management", subtitle:"IoT-Based Trash Bin Monitoring System",
     image:"assets/Smart Wastejpeg.png",
-    description:"Konsep sistem pemantauan tempat sampah pintar yang memanfaatkan Internet of Things untuk memantau kondisi kapasitas tempat sampah.",
-    goal:"Merancang konsep pemantauan yang membantu mengetahui kondisi tempat sampah melalui sensor dan konektivitas internet.",
-    role:"Berkontribusi pada perancangan konsep, identifikasi kebutuhan sistem, arsitektur, serta alur kerja sistem.",
-    learning:"Mengenal integrasi perangkat IoT, sensor, komunikasi MQTT, dashboard, dan penyimpanan data.",
-    tools:"ESP32, Sensor Ultrasonik, WiFi, MQTT HiveMQ, Node-RED, dan Database."
+    description:"A smart waste bin monitoring system concept utilizing the Internet of Things (IoT) to track bin fill levels in real time.",
+    goal:"To design a monitoring concept that tracks waste capacity through sensors and internet connectivity.",
+    role:"Contributed to concept design, system requirements identification, system architecture, and workflow mapping.",
+    learning:"Gained familiarity with IoT device integration, sensors, MQTT communication, dashboards, and data storage.",
+    tools:"ESP32, Ultrasonic Sensor, WiFi, HiveMQ MQTT, Node-RED, and Database."
   },
   {
-    number:"PROJECT 03", title:"Penelitian Generative AI", subtitle:"Analisis Efektivitas Jenis Prompt untuk Menghasilkan Kode pada Generative AI",
+    number:"PROJECT 03", title:"Generative AI Research", subtitle:"Effectiveness Analysis of Prompt Types for Code Generation in Generative AI",
     image:"assets/Generative AI.png",
-    description:"Penelitian yang membahas efektivitas beberapa jenis prompt untuk menghasilkan kode menggunakan Generative AI.",
-    goal:"Menganalisis perbedaan hasil dari Zero-shot, Instruction-based, Contextual, dan Contextual + RAG pada tugas pembuatan kode.",
-    role:"Berkontribusi dalam penyusunan laporan penelitian, pengolahan data, dan analisis hasil penelitian.",
-    learning:"Memahami proses penelitian, perbandingan jenis prompt, pengolahan data, dan interpretasi hasil analisis.",
-    tools:"Zero-shot, Instruction-based, Contextual, Contextual + RAG, SPSS, dan NVivo 12."
+    description:"A research study examining the effectiveness of different prompt engineering techniques for generating code using Generative AI.",
+    goal:"To analyze output differences among Zero-shot, Instruction-based, Contextual, and Contextual + RAG prompts in code generation tasks.",
+    role:"Contributed to research report writing, data processing, and analytical interpretation of results.",
+    learning:"Understood the research methodology, prompt comparison frameworks, data processing, and result interpretation.",
+    tools:"Zero-shot, Instruction-based, Contextual, Contextual + RAG, SPSS, and NVivo 12."
   },
   {
-    number:"PROJECT 04", title:"Analisis Kali Linux dan Ubuntu", subtitle:"Analisis Sistem Operasi Kali Linux dan Ubuntu",
+    number:"PROJECT 04", title:"Kali Linux & Ubuntu Analysis", subtitle:"Operating System Analysis and Comparison of Kali Linux and Ubuntu",
     image:"assets/Kali linux.png",
-    description:"Proyek analisis dan perbandingan dua sistem operasi Linux, yaitu Kali Linux dan Ubuntu.",
-    goal:"Memahami karakteristik, fungsi, serta perbedaan penggunaan kedua sistem operasi sesuai kebutuhan.",
-    role:"Berkontribusi pada dokumentasi teknis, pengumpulan informasi, analisis, dan penyusunan perbandingan.",
-    learning:"Mengenal lingkungan Linux serta memahami bahwa pemilihan sistem operasi perlu disesuaikan dengan tujuan penggunaannya.",
-    tools:"Kali Linux, Ubuntu, dokumentasi teknis, dan analisis perbandingan."
+    description:"An analytical and comparative study of two Linux distributions: Kali Linux and Ubuntu.",
+    goal:"To understand the characteristics, core functions, and use-case differences of both operating systems.",
+    role:"Contributed to technical documentation, information gathering, analysis, and comparative evaluation.",
+    learning:"Explored Linux environments and learned how operating system selection depends on specific operational goals.",
+    tools:"Kali Linux, Ubuntu, Technical Documentation, and Comparative Analysis."
   },
   {
     number:"PROJECT 05", title:"Animal Tic Tac Arena", subtitle:"Game Design Document",
     image:"assets/Animal Tic tac toe.png",
-    description:"Penyusunan dokumen rancangan permainan Animal Tic Tac Arena sebagai acuan konsep dan mekanisme game.",
-    goal:"Mendefinisikan konsep permainan, aturan, karakter, kemampuan khusus, dan sistem peringkat secara terstruktur.",
-    role:"Berkontribusi pada perancangan gameplay, aturan permainan, karakter, kemampuan khusus, dan sistem peringkat.",
-    learning:"Memahami cara menerjemahkan ide permainan menjadi dokumen desain yang memiliki aturan dan alur yang jelas.",
-    tools:"Game Design Document, gameplay design, character design, dan sistem peringkat."
+    description:"Authored the Game Design Document (GDD) for Animal Tic Tac Arena as a blueprint for game concepts and mechanics.",
+    goal:"To define the game concept, core rules, characters, special abilities, and ranking system in a structured format.",
+    role:"Contributed to gameplay design, rule mechanics, character concepts, special abilities, and ranking system design.",
+    learning:"Learned how to translate game ideas into a structured design document with clear rules and user flows.",
+    tools:"Game Design Document, Gameplay Design, Character Design, and Ranking System."
   },
   {
-    number:"PROJECT 06", title:"JIWA+", subtitle:"Perancangan Pengembangan Aplikasi Jiwa+",
+    number:"PROJECT 06", title:"JIWA+", subtitle:"Jiwa+ Application Development Design",
     image:"assets/Jiwa+.png",
-    description:"Proyek perancangan pengembangan aplikasi Jiwa+ dengan fokus pada analisis kondisi aplikasi dan kebutuhan penggunanya.",
-    goal:"Mengidentifikasi permasalahan aplikasi dan merumuskan usulan solusi yang sesuai dengan kebutuhan pengguna.",
-    role:"Berkontribusi pada analisis permasalahan aplikasi, penyusunan usulan solusi, dan identifikasi kebutuhan pengguna.",
-    learning:"Melatih cara melihat sebuah aplikasi dari sudut pandang pengguna serta menghubungkan masalah dengan kebutuhan sistem.",
-    tools:"Analisis aplikasi, identifikasi kebutuhan pengguna, dan perancangan solusi."
+    description:"An application development design project for Jiwa+, focusing on analyzing existing app conditions and user needs.",
+    goal:"To identify usability and functional pain points and formulate proposed solutions aligned with user needs.",
+    role:"Contributed to application issue analysis, solution proposals, and user requirements identification.",
+    learning:"Practiced evaluating an application from the user's perspective and connecting pain points to system requirements.",
+    tools:"Application Analysis, User Requirements Identification, and Solution Design."
   },
   {
-    number:"PROJECT 07", title:"Analisis Topologi Jaringan JN Gaming", subtitle:"Analisis Topologi Jaringan di Warnet JN Gaming",
+    number:"PROJECT 07", title:"JN Gaming Network Topology", subtitle:"Network Topology Analysis at JN Gaming Internet Cafe",
     image:"assets/JN Gaming.png",
-    description:"Analisis struktur jaringan komputer di lingkungan warnet JN Gaming dan hubungan komunikasi antarperangkat.",
-    goal:"Memahami susunan topologi jaringan serta bagaimana perangkat saling terhubung dan bertukar data.",
-    role:"Berkontribusi pada analisis komunikasi data, struktur topologi, dan hubungan antarperangkat.",
-    learning:"Memahami konsep dasar topologi jaringan dan pentingnya struktur jaringan dalam mendukung konektivitas.",
-    tools:"Komunikasi data, topologi jaringan, dan analisis hubungan antarperangkat."
+    description:"An analysis of the computer network infrastructure and device-to-device communication at JN Gaming internet cafe.",
+    goal:"To understand the network topology layout and how devices interconnect and exchange data.",
+    role:"Contributed to data communication analysis, topology structure mapping, and inter-device relationship analysis.",
+    learning:"Grasped fundamental network topology concepts and the role of structured network design in reliable connectivity.",
+    tools:"Data Communication, Network Topology, and Inter-Device Relationship Analysis."
   }
 ];
 
@@ -111,7 +111,7 @@ function openProject(index) {
   document.getElementById("modalTitle").textContent = p.title;
   document.getElementById("modalSubtitle").textContent = p.subtitle;
   document.getElementById("modalImage").src = p.image;
-  document.getElementById("modalImage").alt = `Dokumentasi ${p.title}`;
+  document.getElementById("modalImage").alt = `${p.title} documentation`;
   document.getElementById("modalDescription").textContent = p.description;
   document.getElementById("modalGoal").textContent = p.goal;
   document.getElementById("modalRole").textContent = p.role;

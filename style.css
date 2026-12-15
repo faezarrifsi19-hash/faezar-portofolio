@@ -1,0 +1,122 @@
+/* Faezar Rifsi Septiatshari — Portfolio */
+:root{--cream:#f5f0e8;--paper:#fbf9f5;--sand:#e8ddce;--tan:#c6ad91;--brown:#6d5542;--dark:#30251e;--muted:#83766b;--line:#ded3c5;--white:#fffdfa;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--cream);color:var(--dark);font-family:var(--sans);line-height:1.65}img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1160px,calc(100% - 64px));margin-inline:auto}.section{padding:112px 0}.site-header{position:sticky;top:0;z-index:20;background:rgba(245,240,232,.93);backdrop-filter:blur(14px);border-bottom:1px solid rgba(109,85,66,.12)}.navbar{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 27px var(--serif);letter-spacing:-2px}.brand span{color:var(--tan)}.nav-links{display:flex;gap:27px;align-items:center}.nav-link{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);transition:.2s}.nav-link:hover,.nav-link.active{color:var(--dark)}.nav-link.active:after{content:"";display:block;width:16px;height:1px;background:var(--brown);margin:5px auto 0}.menu-toggle{display:none;border:0;background:none;color:var(--dark)}.hero{min-height:680px;padding:85px 0 76px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:70px}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.18em;color:var(--brown);margin:0 0 24px}.eyebrow-line{display:inline-block;width:28px;height:1px;background:var(--tan);vertical-align:middle;margin-right:10px}.portfolio-word{font-size:11px;letter-spacing:.38em;color:var(--tan);font-weight:700;margin:0 0 12px}.hero h1{font:600 clamp(48px,6vw,76px)/1.05 var(--serif);letter-spacing:-.045em;margin:0}.hero h1 em,h2 em,.large-copy em{font-weight:500;color:var(--brown)}.hero-role{font-size:13px;font-weight:600;margin:25px 0 12px}.hero-role span{color:var(--tan);padding:0 8px}.hero-description{max-width:440px;color:var(--muted);font-size:14px}.hero-actions{display:flex;gap:12px;margin-top:30px}.btn{min-height:48px;padding:0 20px;display:inline-flex;align-items:center;justify-content:center;gap:13px;font-size:11px;font-weight:700;letter-spacing:.04em;transition:.25s;border:1px solid transparent}.btn svg{width:15px}.btn-dark{background:var(--dark);color:var(--white)}.btn-dark:hover{background:var(--brown);transform:translateY(-2px)}.btn-outline{border-color:var(--tan);color:var(--dark)}.btn-outline:hover{background:var(--sand)}.hero-meta{display:flex;gap:25px;margin-top:55px;color:var(--muted);font-size:9px;letter-spacing:.14em}.hero-visual{position:relative;max-width:440px;margin-left:auto;width:100%}.hero-image-frame{height:475px;background:var(--sand);padding:15px;position:relative}.hero-image-frame img{background:#e8ddce}.image-note{position:absolute;bottom:27px;right:26px;background:rgba(251,249,245,.9);padding:7px 11px;font-size:8px;letter-spacing:.16em}.hero-stamp{position:absolute;left:-40px;bottom:45px;background:var(--paper);padding:15px 18px;display:flex;gap:8px;font-size:8px;letter-spacing:.1em;box-shadow:0 10px 30px #30251e12}.hero-number{position:absolute;right:-30px;top:20px;font:italic 18px var(--serif)}.hero-number span{font:10px var(--sans);color:var(--muted)}.scroll-cue{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:13px;color:var(--muted);font-size:8px;letter-spacing:.18em}.scroll-cue svg{width:14px}.about-section{background:var(--paper)}.two-column{display:grid;grid-template-columns:.8fr 1.2fr;gap:110px;align-items:center}.section-intro h2,.section-heading h2,.contact-copy h2{font:600 clamp(40px,5vw,58px)/1.1 var(--serif);letter-spacing:-.04em;margin:0 0 30px}.about-image{height:300px;background:var(--sand);padding:10px}.image-caption{font-size:10px;color:var(--muted);font-style:italic}.about-copy p{font-size:13px;color:var(--muted);margin:0 0 18px}.about-copy .large-copy{font:500 22px/1.5 var(--serif);color:var(--dark);margin-bottom:24px}.about-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}.about-tags span{border:1px solid var(--line);padding:7px 12px;font-size:9px;color:var(--brown);letter-spacing:.05em}.education-section{background:var(--cream)}.section-heading{max-width:620px;margin-bottom:45px}.section-heading>p:last-child,.projects-heading>p{font-size:13px;color:var(--muted);max-width:480px}.education-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.education-card{background:var(--paper);display:grid;grid-template-columns:.9fr 1.1fr;min-height:230px;position:relative}.education-image{min-height:230px;background:var(--sand)}.education-content{padding:35px 25px;position:relative}.year-label{font-size:9px;letter-spacing:.15em;color:var(--brown);font-weight:700}.education-content h3,.activity-body h3{font:600 20px/1.25 var(--serif);margin:13px 0 8px}.education-content p,.activity-body p{font-size:12px;color:var(--muted)}.education-index{position:absolute;bottom:18px;right:20px;color:var(--tan);font:italic 22px var(--serif)}.experience-section{background:var(--paper)}.activity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.activity-card{background:var(--cream)}.activity-image{height:210px;background:var(--sand)}.activity-body{padding:22px}.activity-body h3{font-size:18px}.content-note,.modal-note{font-size:10px;color:var(--muted);margin-top:22px}.skills-section{background:var(--sand)}.skills-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.skill-card{background:var(--paper);padding:24px 19px;min-height:220px;position:relative}.skill-icon{display:grid;place-items:center;width:39px;height:39px;background:var(--sand);color:var(--brown);border-radius:50%}.skill-icon svg{width:18px}.skill-no{position:absolute;right:18px;top:24px;font:italic 14px var(--serif);color:var(--tan)}.skill-card h3{font:600 17px/1.3 var(--serif);margin:22px 0 9px}.skill-card p{font-size:11px;color:var(--muted);margin:0}.projects-section{background:var(--cream)}.projects-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;max-width:none}.projects-heading>p{max-width:340px;margin-bottom:35px}.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 20px}.project-card{padding:0;border:0;text-align:left;background:var(--paper);color:var(--dark);cursor:pointer;overflow:hidden;transition:transform .3s,box-shadow .3s}.project-card:hover{transform:translateY(-7px);box-shadow:0 18px 35px #30251e16}.project-image{display:block;height:220px;background:var(--sand);overflow:hidden}.project-image img{transition:transform .5s}.project-card:hover .project-image img{transform:scale(1.045)}.project-info{display:flex;flex-direction:column;padding:19px 21px 22px}.project-topline{display:flex;justify-content:space-between;align-items:center;font-size:9px;letter-spacing:.13em;color:var(--brown);margin-bottom:12px}.project-topline svg{width:16px}.project-info strong{font:600 21px/1.25 var(--serif);margin-bottom:6px}.project-info>span:last-child{font-size:11px;color:var(--muted)}.contact-section{background:var(--dark);color:var(--paper)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center}.contact-copy .eyebrow{color:var(--tan)}.contact-copy h2{font-size:clamp(48px,6vw,70px)}.contact-copy h2 em{color:var(--tan)}.contact-copy>p:not(.eyebrow){color:#c5b8aa;font-size:13px;max-width:380px;margin-bottom:28px}.btn-light{background:var(--cream);color:var(--dark)}.btn-light:hover{background:var(--tan)}.contact-photo{height:190px;background:#59483a;margin-bottom:18px;padding:8px}.contact-photo img{object-position:center 35%}.contact-row{display:grid;grid-template-columns:1fr auto 16px;gap:12px;align-items:center;padding:17px 0;border-bottom:1px solid #ffffff25;font-size:11px}.contact-row>span{display:flex;align-items:center;gap:9px;color:#c5b8aa}.contact-row>span svg,.contact-row>svg{width:15px}.contact-row strong{font-weight:500}.contact-row>svg{color:var(--tan)}.footer{background:#241b16;color:#c5b8aa}.footer-inner{min-height:85px;display:flex;align-items:center;justify-content:space-between;gap:20px}.footer .brand{color:var(--paper)}.footer p,.back-top{font-size:9px;letter-spacing:.08em}.back-top{color:var(--tan)}.to-top{position:fixed;right:22px;bottom:22px;width:42px;height:42px;border:0;background:var(--brown);color:white;display:grid;place-items:center;z-index:15;opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;cursor:pointer}.to-top.visible{opacity:1;pointer-events:auto;transform:none}.to-top svg{width:17px}.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:24px}.modal.open{display:flex}.modal-backdrop{position:absolute;inset:0;background:#1c140fe0;backdrop-filter:blur(5px)}.modal-panel{position:relative;background:var(--paper);width:min(720px,100%);max-height:90vh;overflow:auto;padding:42px}.modal-close{position:absolute;right:20px;top:20px;width:35px;height:35px;border:1px solid var(--line);background:transparent;display:grid;place-items:center;cursor:pointer}.modal-close svg{width:17px}.modal-panel h2{font:600 38px/1.15 var(--serif);margin:0 0 8px}.modal-subtitle{color:var(--muted);font-size:13px;margin:0 0 22px}.modal-image{height:230px;background:var(--sand);margin-bottom:28px}.modal-content{display:grid;grid-template-columns:1fr 1fr;gap:22px}.modal-content h3{font:600 17px var(--serif);margin:0 0 7px}.modal-content p{font-size:11px;color:var(--muted);margin:0}.modal-note{border-top:1px solid var(--line);padding-top:15px}
+@media(max-width:900px){.nav-links{gap:14px}.nav-link{font-size:9px}.hero-grid{gap:35px}.two-column{gap:55px}.skills-grid{grid-template-columns:repeat(3,1fr)}.contact-grid{gap:50px}.education-card{grid-template-columns:1fr}.education-image{height:180px;min-height:0}}
+@media(max-width:680px){.container{width:min(100% - 38px,520px)}.section{padding:78px 0}.navbar{height:68px}.menu-toggle{display:grid;place-items:center;width:40px;height:40px}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 22px 24px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-link{font-size:11px;padding:11px 0}.nav-link.active:after{display:none}.hero{padding:55px 0 80px}.hero-grid{grid-template-columns:1fr;gap:45px}.hero h1{font-size:55px}.hero-visual{width:86%;margin:0 auto}.hero-image-frame{height:390px}.hero-stamp{left:-25px;bottom:30px}.hero-number{right:-18px}.hero-meta{margin-top:35px;gap:15px;font-size:8px}.scroll-cue{display:none}.two-column,.contact-grid{grid-template-columns:1fr;gap:38px}.section-intro h2,.section-heading h2{font-size:43px}.about-image{height:260px;max-width:320px}.about-copy .large-copy{font-size:20px}.education-grid,.activity-grid{grid-template-columns:1fr}.education-card{grid-template-columns:.85fr 1.15fr;min-height:190px}.education-image{height:auto;min-height:190px}.education-content{padding:25px 18px}.activity-image{height:230px}.skills-grid{grid-template-columns:1fr 1fr}.skill-card{min-height:190px;padding:20px 15px}.skill-card h3{font-size:16px}.projects-heading{display:block}.projects-heading>p{margin:0 0 28px}.projects-grid{grid-template-columns:1fr 1fr;gap:14px}.project-image{height:155px}.project-info{padding:14px}.project-info strong{font-size:17px}.project-info>span:last-child{font-size:10px}.project-topline{font-size:8px}.contact-photo{height:170px}.contact-row{grid-template-columns:1fr auto 14px;gap:7px;font-size:10px}.contact-row strong{font-size:10px}.footer-inner{padding:22px 0;flex-wrap:wrap}.footer p{order:3;width:100%;margin:0}.modal{padding:10px}.modal-panel{padding:32px 22px}.modal-panel h2{font-size:30px}.modal-content{grid-template-columns:1fr;gap:17px}.modal-image{height:180px}}
+@media(max-width:390px){.hero h1{font-size:47px}.projects-grid{grid-template-columns:1fr}.project-image{height:200px}.hero-actions{flex-wrap:wrap}.education-card{grid-template-columns:1fr}.education-image{height:170px;min-height:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* === PERBAIKAN TAMPILAN GAMBAR AGAR UTUH & TIDAK TERPOTONG === */
+
+/* 1. Hero & About: tampilkan foto potret utuh dalam bingkai */
+.hero-image-frame {
+  height: auto;
+  aspect-ratio: 3 / 4;
+  max-height: 520px;
+}
+.hero-image-frame img {
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+.about-image {
+  height: auto;
+  aspect-ratio: 3 / 4;
+  max-height: 400px;
+}
+.about-image img {
+  object-fit: contain;
+  object-position: center top;
+}
+
+/* 2. Education: pastikan wajah/kepala peserta tidak terpotong di bagian atas */
+.education-image {
+  height: 250px;
+  min-height: 250px;
+}
+.education-image img {
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+/* 3. Experience & Activities: tampilkan foto penuh tanpa memotong kepala/kaki */
+.activity-image {
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.activity-image img {
+  object-fit: contain;
+}
+
+/* 4. Projects Card: tampilkan seluruh poster/dokumen/diagram/foto proyek tanpa terpotong */
+.project-image {
+  height: 220px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.project-image img {
+  object-fit: contain;
+}
+
+/* 5. Contact Photo: tampilkan foto kontak secara utuh tanpa terpotong kepala */
+.contact-photo {
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact-photo img {
+  object-fit: contain;
+  object-position: center top;
+}
+
+/* 6. Modal Detail Project: tampilkan gambar dokumen/poster utuh dengan lebar yang pas */
+.modal-image {
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  background: var(--sand);
+  padding: 10px;
+  margin-bottom: 28px;
+}
+
+@media (max-width: 900px) {
+  .education-image {
+    height: 240px;
+    min-height: 240px;
+  }
+}
+
+@media (max-width: 680px) {
+  .hero-image-frame {
+    height: auto;
+    max-height: 430px;
+  }
+  .about-image {
+    height: auto;
+    max-height: 360px;
+    max-width: 300px;
+  }
+  .education-card {
+    grid-template-columns: 1fr;
+  }
+  .education-image {
+    height: 230px;
+    min-height: 230px;
+  }
+  .activity-image {
+    height: 230px;
+  }
+  .project-image {
+    height: 170px;
+  }
+  .contact-photo {
+    height: 230px;
+  }
+}

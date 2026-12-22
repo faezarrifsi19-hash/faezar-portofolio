@@ -19,7 +19,7 @@ const projects = [
   },
   {
     number:"PROJECT 03", title:"Generative AI Research", subtitle:"Effectiveness Analysis of Prompt Types for Code Generation in Generative AI",
-    image:"assets/Generative AI.png",
+    image:"assets/Generative Prompt AI.png",
     description:"A research study examining the effectiveness of different prompt engineering techniques for generating code using Generative AI.",
     goal:"To analyze output differences among Zero-shot, Instruction-based, Contextual, and Contextual + RAG prompts in code generation tasks.",
     role:"Contributed to research report writing, data processing, and analytical interpretation of results.",
@@ -46,7 +46,7 @@ const projects = [
   },
   {
     number:"PROJECT 06", title:"JIWA+", subtitle:"Jiwa+ Application Development Design",
-    image:"assets/Jiwa+.png",
+    image:"assets/Janji jiwa.png",
     description:"An application development design project for Jiwa+, focusing on analyzing existing app conditions and user needs.",
     goal:"To identify usability and functional pain points and formulate proposed solutions aligned with user needs.",
     role:"Contributed to application issue analysis, solution proposals, and user requirements identification.",
